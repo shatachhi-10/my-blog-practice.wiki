@@ -1,0 +1,1 @@
+-e "# Installation Guide\n\n1. Clone the repo\n2. Run your local server\n3. Start contributing" 
